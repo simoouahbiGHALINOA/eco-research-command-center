@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-research-command-center",
+  "iv": "LyhV6djvoE7haJGn",
+  "authTag": "0YQMX6OYXo62CsyZm2Xa5A",
+  "ciphertext": "sQxagpxeCg504WRHZ1Vfpxbeoh3zuw-juTLKzYRjXCYN3YuJzfSO1JgpSantx1_8-S2ubxTKMTz21Xa_LN9T95J4dYAXCXeCR9obh04ZZ_hnUIMm08lKTL1WlSv95wv_ACAdN1C_NftLUmpWmBJnvO-S_EwM5_ztmI2dAbS7L0Lxr16vNlN63bxUWDjAgm4ATk96QfE53ET7EycJmYGz3Y0D05M-9OegerVZojkBQS7ILeQW7drxV0MT3yMi1mlwLn4SKDG1YHILVVYL0P1SQqHXTpW-J9Z3WbmYS4b9lwADXYr0bXv2JxZWbpInTSgzfDnrSLzIL4wdqQtxbh_VpxI1Ommyrw76au6sv8LuPkJFUxq-6dKEjHq4mnVtcz7TcVAjLg3uhBVBL2MrByQ356r2Q_PGv36T4joOvygdUp95_My1SNO8pPmvNU0LCSHk3INtdjDpD7Pke_VnbC_3KGjI2pXhOeSLKuzvQg2dbtWO_i_cqD6SHMW_tYcCPXB04C7nx7smYskXTnOkbIF_Z7iSeV68t2Iy8h7-NwflBRtfhKNGOYiPOtpEK625cFu4FnxpLBmHk-Cp24-nVcyx8KsJl9QMMGGxksJf24aMZskYHT4xS3-UjYh7wYiyqU1XCXN3UtmeJ6A7T27dZQ6evkCahpaSiIOy4J8giaDRj4uOcsRyUV4tX81ZqvzZKyNs-lFVXFUsVGaFYCW7fkwjfuSEzEcCwBg2W670idOLw2AzfxSk2-FMsjFt-BSPyqPCBl4tIJRTkQ",
+  "encryptedAt": "2026-12-11T10:50:05.828Z"
+}
